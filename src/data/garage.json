@@ -1,0 +1,57 @@
+{
+  "driver": {
+    "name": "Michał",
+    "initials": "MK"
+  },
+  "car": {
+    "make": "Volkswagen",
+    "model": "Golf VII",
+    "nickname": "Golf",
+    "variant": "1.5 TSI · 150 KM",
+    "year": 2019,
+    "plate": "EL 7HX42",
+    "mileageKm": 184320
+  },
+  "tasks": [
+    {
+      "id": "brakes-front",
+      "category": "brakes",
+      "title": "Klocki hamulcowe",
+      "subtitle": "Oś przednia",
+      "spotlightText": "Zużywają się szybciej niż wynika to z przebiegu. Warto sprawdzić je przy najbliższej wizycie w warsztacie.",
+      "due": { "kind": "km", "at": 186500, "start": 181800 },
+      "priority": 90,
+      "impact": 8
+    },
+    {
+      "id": "oil-engine",
+      "category": "oil",
+      "title": "Olej silnikowy",
+      "subtitle": "Silnik",
+      "spotlightText": "Warto zaplanować serwis w spokojnym tygodniu. Olej i filtr dobrane do Twojego Golfa zajmą warsztatowi ok. 40 minut.",
+      "due": { "kind": "km", "at": 187200, "start": 177200 },
+      "priority": 72,
+      "impact": 4
+    },
+    {
+      "id": "inspection",
+      "category": "inspection",
+      "title": "Przegląd techniczny",
+      "subtitle": "Termin",
+      "spotlightText": "Warto zarezerwować termin z wyprzedzeniem. Przegląd zajmie ok. godzinę, a auto wróci do Ciebie tego samego dnia.",
+      "due": { "kind": "date", "at": "2027-03-12", "start": "2025-03-12" },
+      "priority": 40,
+      "impact": 2
+    },
+    {
+      "id": "insurance",
+      "category": "insurance",
+      "title": "Polisa OC",
+      "subtitle": "Ubezpieczenie",
+      "spotlightText": "Odnowienie zajmie dosłownie dwie minuty — bez wizyty w salonie i bez papierologii. Warto zrobić to spokojnie, przed końcem terminu.",
+      "due": { "kind": "date", "at": "2027-01-18", "start": "2026-01-18" },
+      "priority": 60,
+      "impact": 2
+    }
+  ]
+}

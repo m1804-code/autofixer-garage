@@ -1,0 +1,65 @@
+{
+  "forecast": {
+    "months": [
+      { "label": "Sty", "amount": 180 },
+      { "label": "Lut", "amount": 120 },
+      { "label": "Mar", "amount": 640 },
+      { "label": "Kwi", "amount": 90 },
+      { "label": "Maj", "amount": 280 },
+      { "label": "Cze", "amount": 530 }
+    ],
+    "total": 1840,
+    "highlightIndex": 2,
+    "note": "Najwięcej w marcu: 640 zł"
+  },
+  "insights": [
+    {
+      "id": "brakes-heat",
+      "category": "Hamulce",
+      "tag": "Warto sprawdzić",
+      "title": "Twoje hamulce pracują ciężej niż myślisz.",
+      "body": "Klocki przednie zużywają się szybciej niż wynika to z przebiegu. Przy 184 tys. km sprawdź je razem z tarczami i płynem hamulcowym — zanim staną się większym wydatkiem.",
+      "image": "workshop"
+    },
+    {
+      "id": "oil-plan",
+      "category": "Olej",
+      "tag": "Dobry moment",
+      "title": "Olej i filtr wymienisz w jednym kroku.",
+      "body": "Do kolejnej wymiany zostało ok. 2 880 km. Zamów olej razem z filtrem — warsztat nie będzie musiał niczego doszukiwać, a Ty zapłacisz mniej za robociznę.",
+      "image": "oil"
+    },
+    {
+      "id": "battery-cold",
+      "category": "Akumulator",
+      "tag": "Zima",
+      "title": "Akumulator lubi chłód mniej niż Ty.",
+      "body": "Przy nocach poniżej 2°C napięcie akumulatora spada szybciej. Jeśli auto pali ciężko po postoju, sprawdź klemy i stan naładowania, zanim zostaniesz pod domem.",
+      "image": "winter"
+    },
+    {
+      "id": "tyre-pressure",
+      "category": "Opony",
+      "tag": "Bezpieczeństwo",
+      "title": "Ciśnienie w oponach zmienia się z temperaturą.",
+      "body": "Każde 10°C mniej to ok. 0,1 bara mniej w oponie. Sprawdź je na zimno raz w miesiącu — poprawisz przyczepność i spalanie.",
+      "image": "road"
+    },
+    {
+      "id": "costs-march",
+      "category": "Wydatki",
+      "tag": "Prognoza",
+      "title": "Największy wydatek czeka w marcu.",
+      "body": "Przegląd techniczny i wymiana klocków mogą zbiec się w czasie. Odłóż ok. 310 zł miesięcznie, a prognoza 1 840 zł na pół roku nie zaskoczy Cię.",
+      "image": "workshop"
+    },
+    {
+      "id": "city-fuel",
+      "category": "Spalanie",
+      "tag": "Miasto",
+      "title": "Miasto zjada o 0,8 l/100 km więcej.",
+      "body": "Krótkie trasy i postoje na światłach podnoszą średnie spalanie. Płynna jazda i sprawdzone ciśnienie w oponach mogą obniżyć rachunek za paliwo o ok. 60 zł miesięcznie.",
+      "image": "engine"
+    }
+  ]
+}

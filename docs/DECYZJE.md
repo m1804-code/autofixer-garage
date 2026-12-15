@@ -1,0 +1,29 @@
+# DECYZJE — Autofixer Garaż
+
+> Dziennik decyzji (ADR-lite). Każdy wpis: kontekst → decyzja → dlaczego → alternatywy / koszt. Dopisuj nowe decyzje z datą; nie przepisuj historii.
+
+## D1. Produkt: „garaż kierowcy”, nie kolejny sklep (15.12.2026)
+
+- **Kontekst:** Autofixer to marketplace części; nowy produkt ma „dać kierowcy niezależność”.
+- **Decyzja:** pierwszy ekran to stan auta, jedna rzecz wymagająca uwagi i Plan opieki; części i asystent są kontekstem, nie celem samym w sobie.
+- **Dlaczego:** kierowca najpierw chce wiedzieć, co się dzieje i co zrobić; zakup ma być konsekwencją, nie punktem wyjścia.
+- **Alternatywy:** ekran katalogu / czat jako home. Odrzucone: nie odpowiadają na pytanie „co z moim autem”.
+
+## D2. Dane w JSON → typy → czyste selektory → widok (15.12.2026)
+
+- **Decyzja:** `src/data/*.json` → `src/domain/types.ts` → `src/domain/garage.ts` / `insights.ts` → komponenty.
+- **Dlaczego:** logikę (forma, terminy km/daty, spotlight, sortowanie, losowanie) testujemy bez renderowania; łatwo podmienić dane na API.
+- **Koszt:** trochę więcej plików; brak runtime'owej walidacji JSON (typy przez `as`).
+
+## D3. Forma 100 − suma `impact` otwartych spraw (15.12.2026)
+
+- **Decyzja:** 84/100 startowo (klocki 8, olej 4, przegląd 2, OC 2); odhaczenie podnosi wynik, wszystkie sprawy = 100 i stan „Wszystko pod kontrolą”.
+- **Dlaczego:** prosta, przewidywalna, natychmiast widoczna reakcja na działanie; dobry demonstracyjny łuk 84 → 92 → 98 → 100.
+- **Ograniczenie:** to nie diagnoza techniczna; „Zrobione” w prototypie oznacza „ogarnięte”, nie „naprawione”.
+
+## D4. Własny bottom sheet zamiast `@gorhom/bottom-sheet` (16.12.2026)
+
+- **Decyzja:** `usePanGesture` (RNGH 3) + Reanimated 4; sprężyna, próg 140 px / 820 px/s, tło i modalność pod kontrolą.
+- **Dlaczego:** mniej zależności, pełna kontrola nad gestem, wyglądem i haptyką; dobra okazja, by pokazać inżynierię ruchu.
+- **Koszt:** sami dbamy o dostępność i przypadki brzegowe (Back, tap w tło, przerwany gest).
+

@@ -27,3 +27,15 @@
 - **Dlaczego:** mniej zależności, pełna kontrola nad gestem, wyglądem i haptyką; dobra okazja, by pokazać inżynierię ruchu.
 - **Koszt:** sami dbamy o dostępność i przypadki brzegowe (Back, tap w tło, przerwany gest).
 
+## D5. Kontekstowy asystent + losowość bez powtórki (16–18.12.2026)
+
+- **Decyzja:** otwarcie z karty sprawy preferuje wskazówkę pasującą do kategorii; jeśli pasuje kilka — losuje; jeśli jedyna pasująca była już pokazana — losuje inną. Sticky CTA i shuffle losują bez preferencji.
+- **Dlaczego:** wymóg „inny tekst przy każdym otwarciu” i sens produktowy (olej → wskazówka o oleju) mogą współistnieć.
+- **Testy:** `pickInsight` (brak powtórki, preferencja, fallback) w `src/domain/__tests__/insights.test.ts`.
+
+## D6. Haptyka przez `expo-haptics` w jednym miejscu (16.12.2026)
+
+- **Decyzja:** `src/lib/haptics.ts` mapuje intencje (`open`, `close`, `select`, `success`, `toggle`), wywołania są best-effort.
+- **Dlaczego:** łatwo zmienić mapowanie i nie powtarzać `try/catch` w komponentach.
+- **Weryfikacja:** wywołania przechodzą na emulatorze; odczucie wymaga fizycznego telefonu.
+

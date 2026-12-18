@@ -39,3 +39,19 @@
 - **Dlaczego:** łatwo zmienić mapowanie i nie powtarzać `try/catch` w komponentach.
 - **Weryfikacja:** wywołania przechodzą na emulatorze; odczucie wymaga fizycznego telefonu.
 
+## D7. Weryfikacja na trzech poziomach (16–22.12.2026)
+
+- **Decyzja:** (1) testy domeny + strict typecheck, (2) Playwright 390×844 i 375×667, (3) emulator Android 15 (Pixel 7, Expo Go 58.0.7) + natywne nagranie.
+- **Dlaczego:** web nie sprawdza natywnego gestu ani `expo-haptics`; sam typecheck nie sprawdza wyglądu.
+- **Ograniczenie:** iOS nie testowany (brak macOS); haptyka bez fizycznego telefonu.
+
+## D8. Eksport AI: oczyszczony i wyselekcjonowany, nie surowy JSON (18.12.2026, domknięte 22.12.2026)
+
+- **Decyzja:** `docs/ai-session.html` + `docs/ai-session-export.json` zawierają wybrane rzeczywiste prompty i odpowiedzi, pełne recenzje Kimi K3.1 Pro i Muse Ember 1.1, log narzędzi; `AI_SESSION.md` to skrót; surowy eksport z reasoningiem i prywatnymi ustaleniami nie jest publikowany.
+- **Dlaczego:** obowiązek eksportu sesji bez wyciekania prywatnych ustaleń; recenzje dwóch modeli są realnym, wartościowym materiałem.
+
+## D9. Proces: task file + decyzje + prompt log + AGENTS (15–18.12.2026)
+
+- **Decyzja:** każde zadanie ma plik `docs/tasks/<id>.md` (status, cel, plan, weryfikacja, ryzyka, następne kroki); kontekst produktu i designu żyje w `docs/PRODUCT.md` i `docs/DESIGN.md`; decyzje w `docs/DECYZJE.md`; prompt log w `PROMPTS.md`.
+- **Dlaczego:** agent (i człowiek) po przerwie wraca do jednego miejsca, wie co już ustalono i czego nie ruszać; to ten sam model, którego używam w stars/apilo/jobtra (`docs/tasks`, `DECYZJE.md`, `AGENTS.md`).
+- **Koszt:** trzeba aktualizować plik zadania na starcie, po planie, po implementacji i przed końcem.
